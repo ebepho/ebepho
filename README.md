@@ -1,9 +1,7 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/46cd8d64-502c-4087-afed-631bd3104ddf" alt="banner" width="100%"/>
+  <img src="https://github.com/user-attachments/assets/a05bb1c5-ed76-41c1-b7b9-6de6f4d8ca83" alt="banner" width="100%"/>
 </p>
-
-# Hi, I'm Phoebe! 👋
 
 <h3 align="left">About me:</h3>
 
