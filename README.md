@@ -6,7 +6,7 @@
 <h3 align="left">About me:</h3>
 
 - 🎓 Computer Engineering student @ University of Toronto  
-- 💡 Interests: Operating Systems, System Design, Machine Learning, Digital Systems  
+- 💡 Interests: Operating Systems, System Design, Digital Systems, Compilers
 
 ---
 
